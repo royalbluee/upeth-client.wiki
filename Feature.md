@@ -24,7 +24,7 @@ Local Storage를 이용하여 관심종목을 관리합니다.
 
 ## 차트
 ![](https://github.com/royalbluee/upeth-client/blob/main/wiki_images/Chart.gif)<br>
-HighChart를 이용하여 차트를 출력합니다.
+HighChart를 사용하여 차트를 출력합니다.
 
 ## 실시간 오더북과 거래내역
 ![](https://github.com/royalbluee/upeth-client/blob/main/wiki_images/Orderbook.gif)<br>
